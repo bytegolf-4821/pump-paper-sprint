@@ -2,10 +2,10 @@
 // Deterministic: decisions use only batch slots, reserves and trade flow.
 import { LAMPORTS_PER_SOL, runBot, type OrderInput } from './vendor/makefun-bot.ts';
 
-const BREADTH_TARGET = 24;
-const MAX_BUYS = 34;
-const BREADTH_STAKE = LAMPORTS_PER_SOL / 66n; // 0.02 SOL
-const MOMO_STAKE = LAMPORTS_PER_SOL / 33n; // 0.05 SOL
+const BREADTH_TARGET = 20;
+const MAX_BUYS = 24;
+const BREADTH_STAKE = LAMPORTS_PER_SOL / 100n; // 0.01 SOL
+const MOMO_STAKE = LAMPORTS_PER_SOL / 100n; // 0.01 SOL
 const MIN_REAL_SOL = 3n * LAMPORTS_PER_SOL;
 const MAX_REAL_SOL = 120n * LAMPORTS_PER_SOL;
 const STOP_PCT = -12;
